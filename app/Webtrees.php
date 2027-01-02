@@ -142,7 +142,7 @@ class Webtrees
     public const string STABILITY = '-alpha.1';
 
     // Version number.
-    public const string VERSION = '2.3.0' . self::STABILITY;
+    public const string VERSION = '2.3.0';
 
     // Project website.
     public const string URL = 'https://webtrees.net/';
